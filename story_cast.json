@@ -1,0 +1,60 @@
+{
+  "_ghi_chu": "Bản nhanh, khịa: mọi vai lấy Adam bựa làm gốc. _gap: nhân khoảng nghỉ giữa các câu. gain: dB.",
+  "_gap": 0.45,
+  "teacher_pig": {
+    "voice": "turbo:Adam bựa",
+    "speed": 1.22,
+    "pitch": 0,
+    "temperature": 1,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "student_fox": {
+    "voice": "mix:Adam bựa+Hải Đăng@0.6",
+    "speed": 1.2,
+    "pitch": 0.8,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "cow_1": {
+    "voice": "mix:Adam bựa+Quốc Tuấn@0.5",
+    "speed": 1.15,
+    "pitch": -1.2,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "cow_2": {
+    "voice": "mix:Adam bựa+Phạm Tuyên@0.4",
+    "speed": 1.22,
+    "pitch": 0,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "cow_3": {
+    "voice": "mix:Adam bựa+Minh Đức@0.5",
+    "speed": 1.12,
+    "pitch": -0.5,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "cow_4": {
+    "voice": "mix:Adam bựa+Xuân Vĩnh@0.4",
+    "speed": 1.2,
+    "pitch": -0.8,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  },
+  "narrator": {
+    "voice": "mix:Adam bựa+Thanh Bình@0.35",
+    "speed": 1.22,
+    "pitch": -0.4,
+    "temperature": 0.95,
+    "max_pause": 0.16,
+    "takes": 3
+  }
+}
