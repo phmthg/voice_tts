@@ -1,0 +1,260 @@
+{
+  "S13_109_teacher_pig": {
+    "pause_after": 0.5
+  },
+  "S13_110_cow_1": {
+    "pause_after": 0.7,
+    "role": {
+      "speed": 1.05
+    }
+  },
+  "S13_111_teacher_pig": {
+    "pause_after": 0.8,
+    "role": {
+      "speed": 1,
+      "pitch": 0.5
+    }
+  },
+  "S13_112_cow_1": {
+    "pause_after": 0.9,
+    "role": {
+      "speed": 1.05
+    }
+  },
+  "S05_026_teacher_pig": {
+    "role": {
+      "speed": 1.16,
+      "pitch": 0,
+      "gain": 0
+    }
+  },
+  "S05_027_teacher_pig": {
+    "role": {
+      "speed": 1.19,
+      "pitch": 0.2,
+      "gain": 0.5
+    }
+  },
+  "S05_028_teacher_pig": {
+    "role": {
+      "speed": 1.22,
+      "pitch": 0.4,
+      "gain": 1
+    }
+  },
+  "S05_029_teacher_pig": {
+    "role": {
+      "speed": 1.25,
+      "pitch": 0.6,
+      "gain": 1.5
+    }
+  },
+  "S05_030_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "pitch": 0.8,
+      "gain": 2
+    }
+  },
+  "S05_031_teacher_pig": {
+    "role": {
+      "speed": 1.31,
+      "pitch": 1,
+      "gain": 2.5
+    }
+  },
+  "S05_032_teacher_pig": {
+    "role": {
+      "speed": 1.34,
+      "pitch": 1.2,
+      "gain": 3
+    }
+  },
+  "S03_013_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "gain": 2,
+      "pitch": 0.4
+    }
+  },
+  "S07_046_teacher_pig": {
+    "role": {
+      "speed": 1.2,
+      "pitch": 0,
+      "gain": 0
+    }
+  },
+  "S07_048_teacher_pig": {
+    "role": {
+      "speed": 1.23,
+      "pitch": 0.25,
+      "gain": 0.6
+    }
+  },
+  "S07_050_teacher_pig": {
+    "role": {
+      "speed": 1.26,
+      "pitch": 0.5,
+      "gain": 1.2
+    }
+  },
+  "S07_052_teacher_pig": {
+    "role": {
+      "speed": 1.29,
+      "pitch": 0.75,
+      "gain": 1.8
+    }
+  },
+  "S07_054_teacher_pig": {
+    "role": {
+      "speed": 1.32,
+      "pitch": 1,
+      "gain": 2.4
+    }
+  },
+  "S06_041_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "gain": 2,
+      "pitch": 0.5
+    }
+  },
+  "S03_017_teacher_pig": {
+    "role": {
+      "speed": 1.27,
+      "gain": 1.5,
+      "pitch": 0.3
+    }
+  },
+  "S03_019_teacher_pig": {
+    "role": {
+      "speed": 1.3,
+      "gain": 2.2,
+      "pitch": 0.5
+    }
+  },
+  "S04_022_teacher_pig": {
+    "role": {
+      "speed": 1.26,
+      "gain": 2,
+      "pitch": 0.4
+    }
+  },
+  "S04_024_teacher_pig": {
+    "role": {
+      "speed": 1.1,
+      "gain": 2.5,
+      "pitch": 0.5
+    },
+    "pause_after": 0.6
+  },
+  "S08_060_teacher_pig": {
+    "role": {
+      "speed": 1.32,
+      "gain": 1,
+      "pitch": 0.5
+    }
+  },
+  "S08_062_teacher_pig": {
+    "role": {
+      "speed": 1.05,
+      "gain": -1.5
+    }
+  },
+  "S08_064_teacher_pig": {
+    "role": {
+      "speed": 1.02,
+      "gain": -2.5
+    }
+  },
+  "S08_066_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "gain": 2.2,
+      "pitch": 0.5
+    }
+  },
+  "S08_067_cow_1": {
+    "role": {
+      "speed": 1.1
+    },
+    "pause_after": 0.6
+  },
+  "S09_074_cow_2": {
+    "role": {
+      "speed": 1.12
+    },
+    "pause_after": 0.6
+  },
+  "S10_083_cow_3": {
+    "role": {
+      "speed": 1.08
+    }
+  },
+  "S10_085_cow_3": {
+    "role": {
+      "speed": 1.08
+    },
+    "pause_after": 0.45
+  },
+  "S10_086_teacher_pig": {
+    "role": {
+      "speed": 1.12,
+      "gain": 1.5,
+      "pitch": 0.4
+    },
+    "pause_after": 0.45
+  },
+  "S10_087_cow_3": {
+    "role": {
+      "speed": 1
+    },
+    "pause_after": 0.35
+  },
+  "S11_092_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "gain": 1.5,
+      "pitch": 0.4
+    }
+  },
+  "S11_094_teacher_pig": {
+    "role": {
+      "speed": 1.3,
+      "gain": 2.3,
+      "pitch": 0.6
+    }
+  },
+  "S12_096_teacher_pig": {
+    "role": {
+      "speed": 1.32,
+      "gain": 2.8,
+      "pitch": 0.7
+    }
+  },
+  "S12_102_teacher_pig": {
+    "role": {
+      "speed": 1.28,
+      "gain": 2.4,
+      "pitch": 0.5
+    },
+    "pause_after": 0.4
+  },
+  "S12_105_cow_1": {
+    "role": {
+      "speed": 1.08
+    },
+    "pause_after": 0.7
+  },
+  "S13_107_teacher_pig": {
+    "role": {
+      "speed": 1.12,
+      "gain": -1
+    }
+  },
+  "S13_113_narrator": {
+    "role": {
+      "speed": 1.12
+    }
+  }
+}

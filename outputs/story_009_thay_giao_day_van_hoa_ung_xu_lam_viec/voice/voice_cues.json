@@ -1,0 +1,906 @@
+[
+  {
+    "cue_id": "S01_001_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",
+    "expected_audio_file": "audio/lines/S01_001_cow_1.mp3"
+  },
+  {
+    "cue_id": "S01_002_teacher_pig",
+    "scene_id": "S01",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",
+    "expected_audio_file": "audio/lines/S01_002_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S01_003_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?",
+    "expected_audio_file": "audio/lines/S01_003_cow_1.mp3"
+  },
+  {
+    "cue_id": "S01_004_teacher_pig",
+    "scene_id": "S01",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Ơ… anh đọc được rồi à?",
+    "expected_audio_file": "audio/lines/S01_004_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S01_005_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Vâng. Vợ tôi vừa gửi. Chị ấy hỏi tôi đang đi dự hội thảo hay đi họp xử lý kỷ luật sinh viên.",
+    "expected_audio_file": "audio/lines/S01_005_cow_1.mp3"
+  },
+  {
+    "cue_id": "S02_006_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Mọi chuyện bắt đầu từ sáng thứ Bảy, tại một hội trường có sức chứa gần năm trăm sinh viên.",
+    "expected_audio_file": "audio/lines/S02_006_narrator.mp3"
+  },
+  {
+    "cue_id": "S02_007_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Bốn doanh nghiệp được mời đến chia sẻ kinh nghiệm. Năm trăm chai nước đã được chuẩn bị. Âm thanh, ánh sáng và máy chiếu đều sẵn sàng.",
+    "expected_audio_file": "audio/lines/S02_007_narrator.mp3"
+  },
+  {
+    "cue_id": "S02_008_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Chỉ thiếu đúng một thứ. Sinh viên.",
+    "expected_audio_file": "audio/lines/S02_008_narrator.mp3"
+  },
+  {
+    "cue_id": "S03_009_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Cáo! Em kiểm tra lại thông báo xem. Có khi nào mình ghi nhầm ngày không?",
+    "expected_audio_file": "audio/lines/S03_009_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S03_010_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ không thầy. Bảy giờ sáng thứ Bảy, đúng hội trường này ạ.",
+    "expected_audio_file": "audio/lines/S03_010_student_fox.mp3"
+  },
+  {
+    "cue_id": "S03_011_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thế sao không có một đứa nào đến?",
+    "expected_audio_file": "audio/lines/S03_011_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S03_012_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Em không biết ạ.",
+    "expected_audio_file": "audio/lines/S03_012_student_fox.mp3"
+  },
+  {
+    "cue_id": "S03_013_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Hội thảo miễn phí. Có nước uống. Có doanh nghiệp đến chia sẻ. Thầy còn chẳng bắt chúng nó đóng một đồng nào. Thế mà không biết đường đến!",
+    "expected_audio_file": "audio/lines/S03_013_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S03_014_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ, hay là mình kiểm tra số lượng đăng ký trước ạ?",
+    "expected_audio_file": "audio/lines/S03_014_student_fox.mp3"
+  },
+  {
+    "cue_id": "S03_015_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thầy không làm form đăng ký.",
+    "expected_audio_file": "audio/lines/S03_015_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S03_016_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Ơ, thế làm sao thầy biết có bao nhiêu bạn đến?",
+    "expected_audio_file": "audio/lines/S03_016_student_fox.mp3"
+  },
+  {
+    "cue_id": "S03_017_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thầy gửi thông báo cho gần năm trăm đứa. Ít nhất cũng phải được một hai trăm đứa chứ!",
+    "expected_audio_file": "audio/lines/S03_017_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S03_018_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ, thế một hai trăm sinh viên ấy là do thầy tự dự kiến ạ?",
+    "expected_audio_file": "audio/lines/S03_018_student_fox.mp3"
+  },
+  {
+    "cue_id": "S03_019_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Chứ chẳng lẽ muốn sinh viên đi học hỏi cũng phải đi năn nỉ từng đứa?",
+    "expected_audio_file": "audio/lines/S03_019_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S04_020_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Bảy giờ ba mươi phút. Bốn vị khách doanh nghiệp đã đến đầy đủ.",
+    "expected_audio_file": "audio/lines/S04_020_narrator.mp3"
+  },
+  {
+    "cue_id": "S04_021_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Thầy Lợn đứng trên sân khấu, nhìn xuống hàng trăm chiếc ghế đỏ trống trơn. Sau vài phút đi qua đi lại, thầy quyết định lấy điện thoại ra.",
+    "expected_audio_file": "audio/lines/S04_021_narrator.mp3"
+  },
+  {
+    "cue_id": "S04_022_teacher_pig",
+    "scene_id": "S04",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Phải có người nói thẳng thì cái thế hệ này mới khá lên được!",
+    "expected_audio_file": "audio/lines/S04_022_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S04_023_student_fox",
+    "scene_id": "S04",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Thầy định làm gì ạ?",
+    "expected_audio_file": "audio/lines/S04_023_student_fox.mp3"
+  },
+  {
+    "cue_id": "S04_024_teacher_pig",
+    "scene_id": "S04",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Viết Facebook!",
+    "expected_audio_file": "audio/lines/S04_024_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S04_025_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Và thế là một bài viết ra đời ngay tại buổi hội thảo về văn hóa ứng xử.",
+    "expected_audio_file": "audio/lines/S04_025_narrator.mp3"
+  },
+  {
+    "cue_id": "S05_026_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Hội trường hôm nay đẹp thật. Đẹp vì vắng bọn ngu, bọn ý thức kém.",
+    "expected_audio_file": "audio/lines/S05_026_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_027_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Xã hội luôn hướng đến những điều tốt đẹp hơn. Và những kẻ thiếu ý thức chưa bao giờ xứng đáng trở thành thành viên của một xã hội văn minh.",
+    "expected_audio_file": "audio/lines/S05_027_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_028_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Chúng tôi thức đêm, đến sớm, chạy ngược chạy xuôi, chuẩn bị chương trình, âm thanh, ánh sáng, nước uống. Để rồi nhận lại một biển ghế đỏ trống trơn.",
+    "expected_audio_file": "audio/lines/S05_028_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_029_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Bốn doanh nghiệp đối tác cũng dành thời gian quý báu của mình để đến đây, cùng chứng kiến cảnh tượng đáng thất vọng này.",
+    "expected_audio_file": "audio/lines/S05_029_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_030_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Cảm giác chẳng khác nào chuẩn bị một tiệc cưới thật lớn, đến giờ tổ chức thì cả cô dâu lẫn chú rể đều bận ngủ.",
+    "expected_audio_file": "audio/lines/S05_030_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_031_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Còn các em, chắc đang bận làm những việc quan trọng hơn như lướt TikTok, ngủ nướng, chơi game, hoặc đơn giản là quên mất mình đang là sinh viên đại học.",
+    "expected_audio_file": "audio/lines/S05_031_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_032_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Lần sau các em không đến cũng được. Hội trường này vốn không dành cho những người có ý thức như vậy. Chỉ tiếc công sức của những người tổ chức.",
+    "expected_audio_file": "audio/lines/S05_032_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S05_033_narrator",
+    "scene_id": "S05",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Thầy Lợn đọc lại bài viết một lần, cảm thấy từng câu từng chữ đều rất sâu sắc, rồi bấm đăng.",
+    "expected_audio_file": "audio/lines/S05_033_narrator.mp3"
+  },
+  {
+    "cue_id": "S06_034_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Thầy ơi, em thấy có một đoạn hơi chưa hợp lý ạ.",
+    "expected_audio_file": "audio/lines/S06_034_student_fox.mp3"
+  },
+  {
+    "cue_id": "S06_035_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Đoạn nào?",
+    "expected_audio_file": "audio/lines/S06_035_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S06_036_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Đoạn thầy ví hội thảo giống như đám cưới ấy.",
+    "expected_audio_file": "audio/lines/S06_036_student_fox.mp3"
+  },
+  {
+    "cue_id": "S06_037_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thầy thấy hình ảnh đấy rất hay.",
+    "expected_audio_file": "audio/lines/S06_037_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S06_038_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Nhưng cô dâu chú rể phải đồng ý cưới thì người ta mới đặt tiệc chứ thầy.",
+    "expected_audio_file": "audio/lines/S06_038_student_fox.mp3"
+  },
+  {
+    "cue_id": "S06_039_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thế ý em là thầy tổ chức sai?",
+    "expected_audio_file": "audio/lines/S06_039_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S06_040_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ không. Em chỉ thắc mắc tại sao mình đặt tiệc trước khi hỏi cô dâu chú rể thôi ạ.",
+    "expected_audio_file": "audio/lines/S06_040_student_fox.mp3"
+  },
+  {
+    "cue_id": "S06_041_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Em còn trẻ, chưa từng đứng ra tổ chức chương trình lớn nên không hiểu được đâu!",
+    "expected_audio_file": "audio/lines/S06_041_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_042_narrator",
+    "scene_id": "S07",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Bài đăng nhanh chóng được chia sẻ. Chỉ có điều, phản ứng của mọi người lại không giống như những gì thầy Lợn mong đợi.",
+    "expected_audio_file": "audio/lines/S07_042_narrator.mp3"
+  },
+  {
+    "cue_id": "S07_043_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Thầy ơi, có người bình luận này.",
+    "expected_audio_file": "audio/lines/S07_043_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_044_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Đọc xem.",
+    "expected_audio_file": "audio/lines/S07_044_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_045_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Bạn ấy hỏi chương trình có bắt buộc tham gia không ạ?",
+    "expected_audio_file": "audio/lines/S07_045_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_046_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Không bắt buộc!",
+    "expected_audio_file": "audio/lines/S07_046_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_047_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Bạn ấy hỏi thế không tham gia thì đã vi phạm quy định nào?",
+    "expected_audio_file": "audio/lines/S07_047_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_048_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Không vi phạm quy định, nhưng thiếu ý thức!",
+    "expected_audio_file": "audio/lines/S07_048_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_049_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Có bạn khác bảo sáng nay bạn ấy đi làm thêm để đóng tiền trọ.",
+    "expected_audio_file": "audio/lines/S07_049_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_050_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Sinh viên bây giờ lúc nào cũng có lý do!",
+    "expected_audio_file": "audio/lines/S07_050_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_051_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Có bạn bảo nhà cách trường ba mươi cây số. Thứ Bảy bạn ấy không có lịch học nên không đến trường.",
+    "expected_audio_file": "audio/lines/S07_051_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_052_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thế sau này đi làm, công ty có việc thì cũng bảo nhà xa à?",
+    "expected_audio_file": "audio/lines/S07_052_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_053_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ, nhưng đây có phải lịch làm việc bắt buộc đâu thầy.",
+    "expected_audio_file": "audio/lines/S07_053_student_fox.mp3"
+  },
+  {
+    "cue_id": "S07_054_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Em đang bênh những đứa thiếu ý thức đấy à?",
+    "expected_audio_file": "audio/lines/S07_054_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S07_055_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ không. Em đang đọc bình luận theo yêu cầu của thầy thôi.",
+    "expected_audio_file": "audio/lines/S07_055_student_fox.mp3"
+  },
+  {
+    "cue_id": "S08_056_narrator",
+    "scene_id": "S08",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Lúc này, vị khách doanh nghiệp đầu tiên tiến lại gần.",
+    "expected_audio_file": "audio/lines/S08_056_narrator.mp3"
+  },
+  {
+    "cue_id": "S08_057_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",
+    "expected_audio_file": "audio/lines/S08_057_cow_1.mp3"
+  },
+  {
+    "cue_id": "S08_058_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",
+    "expected_audio_file": "audio/lines/S08_058_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S08_059_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?",
+    "expected_audio_file": "audio/lines/S08_059_cow_1.mp3"
+  },
+  {
+    "cue_id": "S08_060_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Không, không! Cái đấy là do tôi bức xúc quá thôi anh.",
+    "expected_audio_file": "audio/lines/S08_060_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S08_061_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Tôi hiểu. Chuẩn bị vất vả mà không có người đến thì ai cũng thất vọng. Nhưng tôi muốn hỏi một chút. Có sinh viên nào đã cam kết tham dự rồi tự ý bỏ không?",
+    "expected_audio_file": "audio/lines/S08_061_cow_1.mp3"
+  },
+  {
+    "cue_id": "S08_062_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Dạ không.",
+    "expected_audio_file": "audio/lines/S08_062_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S08_063_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Có sinh viên nào vi phạm nội quy của trường không?",
+    "expected_audio_file": "audio/lines/S08_063_cow_1.mp3"
+  },
+  {
+    "cue_id": "S08_064_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Cũng không.",
+    "expected_audio_file": "audio/lines/S08_064_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S08_065_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Thế cụ thể các bạn ấy đã làm sai điều gì?",
+    "expected_audio_file": "audio/lines/S08_065_cow_1.mp3"
+  },
+  {
+    "cue_id": "S08_066_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Sai ở chỗ không biết trân trọng cơ hội mà chúng ta mang đến!",
+    "expected_audio_file": "audio/lines/S08_066_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S08_067_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Nhưng trước khi mang cơ hội đến, thầy có hỏi xem các bạn ấy đang cần cơ hội gì không?",
+    "expected_audio_file": "audio/lines/S08_067_cow_1.mp3"
+  },
+  {
+    "cue_id": "S09_068_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "voice_key": "cow_2",
+    "text": "Tôi kể thầy nghe chuyện này. Tháng trước công ty tôi tổ chức một buổi workshop miễn phí. Dự kiến tám mươi khách tham dự, cuối cùng chỉ có sáu người đến.",
+    "expected_audio_file": "audio/lines/S09_068_cow_2.mp3"
+  },
+  {
+    "cue_id": "S09_069_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Đấy! Anh cũng hiểu cảm giác này đúng không?",
+    "expected_audio_file": "audio/lines/S09_069_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S09_070_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "voice_key": "cow_2",
+    "text": "Vâng. Hôm sau tôi gọi đội marketing lên họp.",
+    "expected_audio_file": "audio/lines/S09_070_cow_2.mp3"
+  },
+  {
+    "cue_id": "S09_071_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Để xử lý những người không đến à?",
+    "expected_audio_file": "audio/lines/S09_071_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S09_072_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "voice_key": "cow_2",
+    "text": "Không. Để xem tại sao công ty mình tổ chức một chương trình mà chẳng ai muốn đến.",
+    "expected_audio_file": "audio/lines/S09_072_cow_2.mp3"
+  },
+  {
+    "cue_id": "S09_073_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Nhưng sinh viên không giống khách hàng anh ạ.",
+    "expected_audio_file": "audio/lines/S09_073_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S09_074_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "voice_key": "cow_2",
+    "text": "Đúng. Khách hàng không có trách nhiệm phải học cách ứng xử từ tôi. Còn sinh viên thì học cách ứng xử từ thầy.",
+    "expected_audio_file": "audio/lines/S09_074_cow_2.mp3"
+  },
+  {
+    "cue_id": "S10_075_narrator",
+    "scene_id": "S10",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Thầy Lợn bắt đầu cảm thấy cuộc trò chuyện không còn đi đúng hướng mình mong muốn. Thầy quay sang Cáo.",
+    "expected_audio_file": "audio/lines/S10_075_narrator.mp3"
+  },
+  {
+    "cue_id": "S10_076_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Em mở slide chương trình lên đi. Để các anh xem hôm nay thầy đã chuẩn bị những gì.",
+    "expected_audio_file": "audio/lines/S10_076_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S10_077_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Vâng ạ.",
+    "expected_audio_file": "audio/lines/S10_077_student_fox.mp3"
+  },
+  {
+    "cue_id": "S10_078_narrator",
+    "scene_id": "S10",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Chiếc máy chiếu sáng lên. Trên màn hình hiện ra dòng chữ lớn.",
+    "expected_audio_file": "audio/lines/S10_078_narrator.mp3"
+  },
+  {
+    "cue_id": "S10_079_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Kỹ năng ứng xử chuyên nghiệp trong môi trường làm việc.",
+    "expected_audio_file": "audio/lines/S10_079_student_fox.mp3"
+  },
+  {
+    "cue_id": "S10_080_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Đấy! Thầy dành cả tuần để soạn nội dung này cho sinh viên!",
+    "expected_audio_file": "audio/lines/S10_080_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S10_081_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "voice_key": "cow_3",
+    "text": "Em chuyển sang trang tiếp theo được không?",
+    "expected_audio_file": "audio/lines/S10_081_cow_3.mp3"
+  },
+  {
+    "cue_id": "S10_082_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ.",
+    "expected_audio_file": "audio/lines/S10_082_student_fox.mp3"
+  },
+  {
+    "cue_id": "S10_083_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "voice_key": "cow_3",
+    "text": "Ồ, nội dung hay đấy! Bình tĩnh trước những tình huống không như mong muốn. Tôn trọng sự khác biệt. Không quy chụp, không xúc phạm cá nhân. Phê bình hành vi thay vì công kích con người.",
+    "expected_audio_file": "audio/lines/S10_083_cow_3.mp3"
+  },
+  {
+    "cue_id": "S10_084_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Vâng. Những kỹ năng này sinh viên bây giờ rất thiếu!",
+    "expected_audio_file": "audio/lines/S10_084_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S10_085_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "voice_key": "cow_3",
+    "text": "Thầy viết slide này trước hay sau bài đăng Facebook vậy?",
+    "expected_audio_file": "audio/lines/S10_085_cow_3.mp3"
+  },
+  {
+    "cue_id": "S10_086_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Trước chứ anh!",
+    "expected_audio_file": "audio/lines/S10_086_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S10_087_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "voice_key": "cow_3",
+    "text": "Thảo nào.",
+    "expected_audio_file": "audio/lines/S10_087_cow_3.mp3"
+  },
+  {
+    "cue_id": "S10_088_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thảo nào là sao anh?",
+    "expected_audio_file": "audio/lines/S10_088_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S10_089_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "voice_key": "cow_3",
+    "text": "Không có gì. Tôi tưởng thầy vừa rút kinh nghiệm xong.",
+    "expected_audio_file": "audio/lines/S10_089_cow_3.mp3"
+  },
+  {
+    "cue_id": "S11_090_narrator",
+    "scene_id": "S11",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Cáo đứng bên cạnh máy tính, cố gắng nhịn cười. Trong khi đó, vị khách doanh nghiệp thứ tư mở điện thoại.",
+    "expected_audio_file": "audio/lines/S11_090_narrator.mp3"
+  },
+  {
+    "cue_id": "S11_091_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "voice_key": "cow_4",
+    "text": "Thầy ơi, bên công ty tôi vừa nhắn sang. Họ muốn thầy bỏ tên doanh nghiệp chúng tôi khỏi bài đăng.",
+    "expected_audio_file": "audio/lines/S11_091_cow_4.mp3"
+  },
+  {
+    "cue_id": "S11_092_teacher_pig",
+    "scene_id": "S11",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Ơ, nhưng tôi đang bảo vệ công sức của các anh mà!",
+    "expected_audio_file": "audio/lines/S11_092_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S11_093_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "voice_key": "cow_4",
+    "text": "Công sức của chúng tôi không cần được bảo vệ bằng cách xúc phạm sinh viên.",
+    "expected_audio_file": "audio/lines/S11_093_cow_4.mp3"
+  },
+  {
+    "cue_id": "S11_094_teacher_pig",
+    "scene_id": "S11",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Nhưng các anh đến đây mất cả buổi sáng thứ Bảy!",
+    "expected_audio_file": "audio/lines/S11_094_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S11_095_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "voice_key": "cow_4",
+    "text": "Đúng. Chúng tôi tự nguyện nhận lời tham gia. Còn các bạn sinh viên thì chưa nhận lời. Hai việc đó khác nhau mà thầy.",
+    "expected_audio_file": "audio/lines/S11_095_cow_4.mp3"
+  },
+  {
+    "cue_id": "S12_096_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thôi được rồi! Nếu mọi người thấy ngôn ngữ chưa phù hợp thì tôi xóa bài!",
+    "expected_audio_file": "audio/lines/S12_096_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S12_097_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ, thầy có cần em soạn lời xin lỗi không ạ?",
+    "expected_audio_file": "audio/lines/S12_097_student_fox.mp3"
+  },
+  {
+    "cue_id": "S12_098_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Có. Em viết thế này. Tôi xin phép xóa bài viết vì sử dụng ngôn ngữ chưa phù hợp. Thành thật xin lỗi các bạn theo dõi. Bài viết chỉ thể hiện quan điểm cá nhân, không đại diện cho nhà trường.",
+    "expected_audio_file": "audio/lines/S12_098_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S12_099_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Dạ, thế còn các bạn sinh viên thì sao ạ?",
+    "expected_audio_file": "audio/lines/S12_099_student_fox.mp3"
+  },
+  {
+    "cue_id": "S12_100_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Sinh viên thì sao?",
+    "expected_audio_file": "audio/lines/S12_100_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S12_101_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "voice_key": "student_fox",
+    "text": "Thầy xin lỗi những người theo dõi, nhưng người bị thầy chửi là sinh viên mà.",
+    "expected_audio_file": "audio/lines/S12_101_student_fox.mp3"
+  },
+  {
+    "cue_id": "S12_102_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thì đằng nào chúng nó chẳng đọc được!",
+    "expected_audio_file": "audio/lines/S12_102_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S12_103_cow_1",
+    "scene_id": "S12",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Thầy cho em ấy mở lại slide lúc nãy đi.",
+    "expected_audio_file": "audio/lines/S12_103_cow_1.mp3"
+  },
+  {
+    "cue_id": "S12_104_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Slide nào anh?",
+    "expected_audio_file": "audio/lines/S12_104_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S12_105_cow_1",
+    "scene_id": "S12",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Cái phần chịu trách nhiệm về lời nói và hành vi của mình ấy.",
+    "expected_audio_file": "audio/lines/S12_105_cow_1.mp3"
+  },
+  {
+    "cue_id": "S13_106_narrator",
+    "scene_id": "S13",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Gần chín giờ sáng. Hội trường vẫn không có một sinh viên nào đến tham dự. Thầy Lợn nhìn bốn vị khách, thở dài.",
+    "expected_audio_file": "audio/lines/S13_106_narrator.mp3"
+  },
+  {
+    "cue_id": "S13_107_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Thôi, chương trình hôm nay chắc phải hủy rồi. Tiếc thật. Bao nhiêu nội dung về văn hóa ứng xử mà chẳng có sinh viên nào được học.",
+    "expected_audio_file": "audio/lines/S13_107_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S13_108_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Không cần hủy đâu thầy.",
+    "expected_audio_file": "audio/lines/S13_108_cow_1.mp3"
+  },
+  {
+    "cue_id": "S13_109_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Ơ, nhưng có ai đến học đâu anh?",
+    "expected_audio_file": "audio/lines/S13_109_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S13_110_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Có một người rồi mà.",
+    "expected_audio_file": "audio/lines/S13_110_cow_1.mp3"
+  },
+  {
+    "cue_id": "S13_111_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "voice_key": "teacher_pig",
+    "text": "Ai?",
+    "expected_audio_file": "audio/lines/S13_111_teacher_pig.mp3"
+  },
+  {
+    "cue_id": "S13_112_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "voice_key": "cow_1",
+    "text": "Thầy ngồi xuống đi. Để chúng tôi chia sẻ.",
+    "expected_audio_file": "audio/lines/S13_112_cow_1.mp3"
+  },
+  {
+    "cue_id": "S13_113_narrator",
+    "scene_id": "S13",
+    "speaker": "Người kể",
+    "voice_key": "narrator",
+    "text": "Và đó là buổi hội thảo đầu tiên trong sự nghiệp giảng dạy của thầy Lợn, mà người tổ chức cũng là người duy nhất cần được đào tạo.",
+    "expected_audio_file": "audio/lines/S13_113_narrator.mp3"
+  }
+]

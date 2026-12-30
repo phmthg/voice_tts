@@ -14,7 +14,7 @@ cd voice_tts
 ```
 
 Lần đầu sẽ tải thư viện (khoảng 1 GB) và mô hình giọng nên cần internet.
-Giọng nhân bản không nằm trong repo. Muốn dùng lại, chép `data/user_voices_v3_turbo.json` từ máy cũ vào `data/`.
+Giọng nhân bản (`data/`) và các file đã tạo (`outputs/`) có sẵn trong repo.
 
 ## Chạy
 

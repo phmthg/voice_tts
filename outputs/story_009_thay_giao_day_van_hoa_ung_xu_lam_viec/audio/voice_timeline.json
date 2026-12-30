@@ -1,0 +1,906 @@
+[
+  {
+    "cue_id": "S01_001_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "text": "Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",
+    "start": 0.0,
+    "end": 2.415
+  },
+  {
+    "cue_id": "S01_002_teacher_pig",
+    "scene_id": "S01",
+    "speaker": "Thầy Lợn",
+    "text": "Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",
+    "start": 2.55,
+    "end": 5.562
+  },
+  {
+    "cue_id": "S01_003_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "text": "À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?",
+    "start": 5.697,
+    "end": 10.693
+  },
+  {
+    "cue_id": "S01_004_teacher_pig",
+    "scene_id": "S01",
+    "speaker": "Thầy Lợn",
+    "text": "Ơ… anh đọc được rồi à?",
+    "start": 10.828,
+    "end": 12.101
+  },
+  {
+    "cue_id": "S01_005_cow_1",
+    "scene_id": "S01",
+    "speaker": "Bò 1",
+    "text": "Vâng. Vợ tôi vừa gửi. Chị ấy hỏi tôi đang đi dự hội thảo hay đi họp xử lý kỷ luật sinh viên.",
+    "start": 12.236,
+    "end": 16.995
+  },
+  {
+    "cue_id": "S02_006_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "text": "Mọi chuyện bắt đầu từ sáng thứ Bảy, tại một hội trường có sức chứa gần năm trăm sinh viên.",
+    "start": 17.4,
+    "end": 21.265
+  },
+  {
+    "cue_id": "S02_007_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "text": "Bốn doanh nghiệp được mời đến chia sẻ kinh nghiệm. Năm trăm chai nước đã được chuẩn bị. Âm thanh, ánh sáng và máy chiếu đều sẵn sàng.",
+    "start": 21.422,
+    "end": 27.154
+  },
+  {
+    "cue_id": "S02_008_narrator",
+    "scene_id": "S02",
+    "speaker": "Người kể",
+    "text": "Chỉ thiếu đúng một thứ. Sinh viên.",
+    "start": 27.312,
+    "end": 29.055
+  },
+  {
+    "cue_id": "S03_009_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Cáo! Em kiểm tra lại thông báo xem. Có khi nào mình ghi nhầm ngày không?",
+    "start": 29.46,
+    "end": 32.775
+  },
+  {
+    "cue_id": "S03_010_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "text": "Dạ không thầy. Bảy giờ sáng thứ Bảy, đúng hội trường này ạ.",
+    "start": 32.91,
+    "end": 35.42
+  },
+  {
+    "cue_id": "S03_011_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Thế sao không có một đứa nào đến?",
+    "start": 35.555,
+    "end": 37.106
+  },
+  {
+    "cue_id": "S03_012_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "text": "Em không biết ạ.",
+    "start": 37.241,
+    "end": 37.874
+  },
+  {
+    "cue_id": "S03_013_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Hội thảo miễn phí. Có nước uống. Có doanh nghiệp đến chia sẻ. Thầy còn chẳng bắt chúng nó đóng một đồng nào. Thế mà không biết đường đến!",
+    "start": 38.009,
+    "end": 43.624
+  },
+  {
+    "cue_id": "S03_014_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "text": "Dạ, hay là mình kiểm tra số lượng đăng ký trước ạ?",
+    "start": 43.759,
+    "end": 45.879
+  },
+  {
+    "cue_id": "S03_015_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Thầy không làm form đăng ký.",
+    "start": 46.014,
+    "end": 47.511
+  },
+  {
+    "cue_id": "S03_016_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "text": "Ơ, thế làm sao thầy biết có bao nhiêu bạn đến?",
+    "start": 47.646,
+    "end": 49.623
+  },
+  {
+    "cue_id": "S03_017_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Thầy gửi thông báo cho gần năm trăm đứa. Ít nhất cũng phải được một hai trăm đứa chứ!",
+    "start": 49.758,
+    "end": 53.186
+  },
+  {
+    "cue_id": "S03_018_student_fox",
+    "scene_id": "S03",
+    "speaker": "Cáo",
+    "text": "Dạ, thế một hai trăm sinh viên ấy là do thầy tự dự kiến ạ?",
+    "start": 53.321,
+    "end": 56.157
+  },
+  {
+    "cue_id": "S03_019_teacher_pig",
+    "scene_id": "S03",
+    "speaker": "Thầy Lợn",
+    "text": "Chứ chẳng lẽ muốn sinh viên đi học hỏi cũng phải đi năn nỉ từng đứa?",
+    "start": 56.292,
+    "end": 59.027
+  },
+  {
+    "cue_id": "S04_020_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "text": "Bảy giờ ba mươi phút. Bốn vị khách doanh nghiệp đã đến đầy đủ.",
+    "start": 59.432,
+    "end": 62.039
+  },
+  {
+    "cue_id": "S04_021_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "text": "Thầy Lợn đứng trên sân khấu, nhìn xuống hàng trăm chiếc ghế đỏ trống trơn. Sau vài phút đi qua đi lại, thầy quyết định lấy điện thoại ra.",
+    "start": 62.196,
+    "end": 68.067
+  },
+  {
+    "cue_id": "S04_022_teacher_pig",
+    "scene_id": "S04",
+    "speaker": "Thầy Lợn",
+    "text": "Phải có người nói thẳng thì cái thế hệ này mới khá lên được!",
+    "start": 68.202,
+    "end": 70.552
+  },
+  {
+    "cue_id": "S04_023_student_fox",
+    "scene_id": "S04",
+    "speaker": "Cáo",
+    "text": "Thầy định làm gì ạ?",
+    "start": 70.687,
+    "end": 71.609
+  },
+  {
+    "cue_id": "S04_024_teacher_pig",
+    "scene_id": "S04",
+    "speaker": "Thầy Lợn",
+    "text": "Viết Facebook!",
+    "start": 71.744,
+    "end": 72.494
+  },
+  {
+    "cue_id": "S04_025_narrator",
+    "scene_id": "S04",
+    "speaker": "Người kể",
+    "text": "Và thế là một bài viết ra đời ngay tại buổi hội thảo về văn hóa ứng xử.",
+    "start": 73.094,
+    "end": 76.394
+  },
+  {
+    "cue_id": "S05_026_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Hội trường hôm nay đẹp thật. Đẹp vì vắng bọn ngu, bọn ý thức kém.",
+    "start": 76.799,
+    "end": 79.747
+  },
+  {
+    "cue_id": "S05_027_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Xã hội luôn hướng đến những điều tốt đẹp hơn. Và những kẻ thiếu ý thức chưa bao giờ xứng đáng trở thành thành viên của một xã hội văn minh.",
+    "start": 79.905,
+    "end": 85.872
+  },
+  {
+    "cue_id": "S05_028_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Chúng tôi thức đêm, đến sớm, chạy ngược chạy xuôi, chuẩn bị chương trình, âm thanh, ánh sáng, nước uống. Để rồi nhận lại một biển ghế đỏ trống trơn.",
+    "start": 86.029,
+    "end": 92.742
+  },
+  {
+    "cue_id": "S05_029_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Bốn doanh nghiệp đối tác cũng dành thời gian quý báu của mình để đến đây, cùng chứng kiến cảnh tượng đáng thất vọng này.",
+    "start": 92.9,
+    "end": 97.522
+  },
+  {
+    "cue_id": "S05_030_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Cảm giác chẳng khác nào chuẩn bị một tiệc cưới thật lớn, đến giờ tổ chức thì cả cô dâu lẫn chú rể đều bận ngủ.",
+    "start": 97.68,
+    "end": 102.335
+  },
+  {
+    "cue_id": "S05_031_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Còn các em, chắc đang bận làm những việc quan trọng hơn như lướt TikTok, ngủ nướng, chơi game, hoặc đơn giản là quên mất mình đang là sinh viên đại học.",
+    "start": 102.492,
+    "end": 108.32
+  },
+  {
+    "cue_id": "S05_032_teacher_pig",
+    "scene_id": "S05",
+    "speaker": "Thầy Lợn",
+    "text": "Lần sau các em không đến cũng được. Hội trường này vốn không dành cho những người có ý thức như vậy. Chỉ tiếc công sức của những người tổ chức.",
+    "start": 108.478,
+    "end": 113.751
+  },
+  {
+    "cue_id": "S05_033_narrator",
+    "scene_id": "S05",
+    "speaker": "Người kể",
+    "text": "Thầy Lợn đọc lại bài viết một lần, cảm thấy từng câu từng chữ đều rất sâu sắc, rồi bấm đăng.",
+    "start": 113.886,
+    "end": 117.762
+  },
+  {
+    "cue_id": "S06_034_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "text": "Thầy ơi, em thấy có một đoạn hơi chưa hợp lý ạ.",
+    "start": 118.167,
+    "end": 120.287
+  },
+  {
+    "cue_id": "S06_035_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "text": "Đoạn nào?",
+    "start": 120.422,
+    "end": 121.098
+  },
+  {
+    "cue_id": "S06_036_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "text": "Đoạn thầy ví hội thảo giống như đám cưới ấy.",
+    "start": 121.233,
+    "end": 122.937
+  },
+  {
+    "cue_id": "S06_037_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "text": "Thầy thấy hình ảnh đấy rất hay.",
+    "start": 123.072,
+    "end": 124.512
+  },
+  {
+    "cue_id": "S06_038_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "text": "Nhưng cô dâu chú rể phải đồng ý cưới thì người ta mới đặt tiệc chứ thầy.",
+    "start": 124.647,
+    "end": 127.702
+  },
+  {
+    "cue_id": "S06_039_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "text": "Thế ý em là thầy tổ chức sai?",
+    "start": 127.837,
+    "end": 129.249
+  },
+  {
+    "cue_id": "S06_040_student_fox",
+    "scene_id": "S06",
+    "speaker": "Cáo",
+    "text": "Dạ không. Em chỉ thắc mắc tại sao mình đặt tiệc trước khi hỏi cô dâu chú rể thôi ạ.",
+    "start": 129.384,
+    "end": 132.961
+  },
+  {
+    "cue_id": "S06_041_teacher_pig",
+    "scene_id": "S06",
+    "speaker": "Thầy Lợn",
+    "text": "Em còn trẻ, chưa từng đứng ra tổ chức chương trình lớn nên không hiểu được đâu!",
+    "start": 133.096,
+    "end": 136.247
+  },
+  {
+    "cue_id": "S07_042_narrator",
+    "scene_id": "S07",
+    "speaker": "Người kể",
+    "text": "Bài đăng nhanh chóng được chia sẻ. Chỉ có điều, phản ứng của mọi người lại không giống như những gì thầy Lợn mong đợi.",
+    "start": 136.652,
+    "end": 141.136
+  },
+  {
+    "cue_id": "S07_043_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Thầy ơi, có người bình luận này.",
+    "start": 141.271,
+    "end": 142.619
+  },
+  {
+    "cue_id": "S07_044_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Đọc xem.",
+    "start": 142.754,
+    "end": 143.444
+  },
+  {
+    "cue_id": "S07_045_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Bạn ấy hỏi chương trình có bắt buộc tham gia không ạ?",
+    "start": 143.579,
+    "end": 145.956
+  },
+  {
+    "cue_id": "S07_046_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Không bắt buộc!",
+    "start": 146.091,
+    "end": 146.735
+  },
+  {
+    "cue_id": "S07_047_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Bạn ấy hỏi thế không tham gia thì đã vi phạm quy định nào?",
+    "start": 146.87,
+    "end": 149.176
+  },
+  {
+    "cue_id": "S07_048_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Không vi phạm quy định, nhưng thiếu ý thức!",
+    "start": 149.311,
+    "end": 150.979
+  },
+  {
+    "cue_id": "S07_049_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Có bạn khác bảo sáng nay bạn ấy đi làm thêm để đóng tiền trọ.",
+    "start": 151.114,
+    "end": 153.75
+  },
+  {
+    "cue_id": "S07_050_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Sinh viên bây giờ lúc nào cũng có lý do!",
+    "start": 153.885,
+    "end": 155.755
+  },
+  {
+    "cue_id": "S07_051_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Có bạn bảo nhà cách trường ba mươi cây số. Thứ Bảy bạn ấy không có lịch học nên không đến trường.",
+    "start": 155.89,
+    "end": 160.158
+  },
+  {
+    "cue_id": "S07_052_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Thế sau này đi làm, công ty có việc thì cũng bảo nhà xa à?",
+    "start": 160.293,
+    "end": 162.943
+  },
+  {
+    "cue_id": "S07_053_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Dạ, nhưng đây có phải lịch làm việc bắt buộc đâu thầy.",
+    "start": 163.078,
+    "end": 165.396
+  },
+  {
+    "cue_id": "S07_054_teacher_pig",
+    "scene_id": "S07",
+    "speaker": "Thầy Lợn",
+    "text": "Em đang bênh những đứa thiếu ý thức đấy à?",
+    "start": 165.531,
+    "end": 167.386
+  },
+  {
+    "cue_id": "S07_055_student_fox",
+    "scene_id": "S07",
+    "speaker": "Cáo",
+    "text": "Dạ không. Em đang đọc bình luận theo yêu cầu của thầy thôi.",
+    "start": 167.521,
+    "end": 169.856
+  },
+  {
+    "cue_id": "S08_056_narrator",
+    "scene_id": "S08",
+    "speaker": "Người kể",
+    "text": "Lúc này, vị khách doanh nghiệp đầu tiên tiến lại gần.",
+    "start": 170.261,
+    "end": 172.334
+  },
+  {
+    "cue_id": "S08_057_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",
+    "start": 172.469,
+    "end": 174.948
+  },
+  {
+    "cue_id": "S08_058_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "text": "Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",
+    "start": 175.083,
+    "end": 178.265
+  },
+  {
+    "cue_id": "S08_059_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?",
+    "start": 178.4,
+    "end": 183.706
+  },
+  {
+    "cue_id": "S08_060_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "text": "Không, không! Cái đấy là do tôi bức xúc quá thôi anh.",
+    "start": 183.841,
+    "end": 186.127
+  },
+  {
+    "cue_id": "S08_061_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "Tôi hiểu. Chuẩn bị vất vả mà không có người đến thì ai cũng thất vọng. Nhưng tôi muốn hỏi một chút. Có sinh viên nào đã cam kết tham dự rồi tự ý bỏ không?",
+    "start": 186.262,
+    "end": 193.658
+  },
+  {
+    "cue_id": "S08_062_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "text": "Dạ không.",
+    "start": 193.793,
+    "end": 194.491
+  },
+  {
+    "cue_id": "S08_063_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "Có sinh viên nào vi phạm nội quy của trường không?",
+    "start": 194.626,
+    "end": 196.957
+  },
+  {
+    "cue_id": "S08_064_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "text": "Cũng không.",
+    "start": 197.092,
+    "end": 197.767
+  },
+  {
+    "cue_id": "S08_065_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "Thế cụ thể các bạn ấy đã làm sai điều gì?",
+    "start": 197.902,
+    "end": 200.093
+  },
+  {
+    "cue_id": "S08_066_teacher_pig",
+    "scene_id": "S08",
+    "speaker": "Thầy Lợn",
+    "text": "Sai ở chỗ không biết trân trọng cơ hội mà chúng ta mang đến!",
+    "start": 200.228,
+    "end": 202.822
+  },
+  {
+    "cue_id": "S08_067_cow_1",
+    "scene_id": "S08",
+    "speaker": "Bò 1",
+    "text": "Nhưng trước khi mang cơ hội đến, thầy có hỏi xem các bạn ấy đang cần cơ hội gì không?",
+    "start": 202.957,
+    "end": 207.078
+  },
+  {
+    "cue_id": "S09_068_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "text": "Tôi kể thầy nghe chuyện này. Tháng trước công ty tôi tổ chức một buổi workshop miễn phí. Dự kiến tám mươi khách tham dự, cuối cùng chỉ có sáu người đến.",
+    "start": 207.678,
+    "end": 214.071
+  },
+  {
+    "cue_id": "S09_069_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "text": "Đấy! Anh cũng hiểu cảm giác này đúng không?",
+    "start": 214.206,
+    "end": 216.096
+  },
+  {
+    "cue_id": "S09_070_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "text": "Vâng. Hôm sau tôi gọi đội marketing lên họp.",
+    "start": 216.231,
+    "end": 218.571
+  },
+  {
+    "cue_id": "S09_071_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "text": "Để xử lý những người không đến à?",
+    "start": 218.706,
+    "end": 220.14
+  },
+  {
+    "cue_id": "S09_072_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "text": "Không. Để xem tại sao công ty mình tổ chức một chương trình mà chẳng ai muốn đến.",
+    "start": 220.275,
+    "end": 223.895
+  },
+  {
+    "cue_id": "S09_073_teacher_pig",
+    "scene_id": "S09",
+    "speaker": "Thầy Lợn",
+    "text": "Nhưng sinh viên không giống khách hàng anh ạ.",
+    "start": 224.03,
+    "end": 225.954
+  },
+  {
+    "cue_id": "S09_074_cow_2",
+    "scene_id": "S09",
+    "speaker": "Bò 2",
+    "text": "Đúng. Khách hàng không có trách nhiệm phải học cách ứng xử từ tôi. Còn sinh viên thì học cách ứng xử từ thầy.",
+    "start": 226.089,
+    "end": 231.351
+  },
+  {
+    "cue_id": "S10_075_narrator",
+    "scene_id": "S10",
+    "speaker": "Người kể",
+    "text": "Thầy Lợn bắt đầu cảm thấy cuộc trò chuyện không còn đi đúng hướng mình mong muốn. Thầy quay sang Cáo.",
+    "start": 231.951,
+    "end": 235.71
+  },
+  {
+    "cue_id": "S10_076_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "text": "Em mở slide chương trình lên đi. Để các anh xem hôm nay thầy đã chuẩn bị những gì.",
+    "start": 235.845,
+    "end": 239.55
+  },
+  {
+    "cue_id": "S10_077_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "text": "Vâng ạ.",
+    "start": 239.685,
+    "end": 240.18
+  },
+  {
+    "cue_id": "S10_078_narrator",
+    "scene_id": "S10",
+    "speaker": "Người kể",
+    "text": "Chiếc máy chiếu sáng lên. Trên màn hình hiện ra dòng chữ lớn.",
+    "start": 240.315,
+    "end": 242.863
+  },
+  {
+    "cue_id": "S10_079_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "text": "Kỹ năng ứng xử chuyên nghiệp trong môi trường làm việc.",
+    "start": 242.998,
+    "end": 245.032
+  },
+  {
+    "cue_id": "S10_080_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "text": "Đấy! Thầy dành cả tuần để soạn nội dung này cho sinh viên!",
+    "start": 245.167,
+    "end": 247.752
+  },
+  {
+    "cue_id": "S10_081_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "text": "Em chuyển sang trang tiếp theo được không?",
+    "start": 247.887,
+    "end": 249.863
+  },
+  {
+    "cue_id": "S10_082_student_fox",
+    "scene_id": "S10",
+    "speaker": "Cáo",
+    "text": "Dạ.",
+    "start": 249.998,
+    "end": 250.344
+  },
+  {
+    "cue_id": "S10_083_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "text": "Ồ, nội dung hay đấy! Bình tĩnh trước những tình huống không như mong muốn. Tôn trọng sự khác biệt. Không quy chụp, không xúc phạm cá nhân. Phê bình hành vi thay vì công kích con người.",
+    "start": 250.479,
+    "end": 259.528
+  },
+  {
+    "cue_id": "S10_084_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "text": "Vâng. Những kỹ năng này sinh viên bây giờ rất thiếu!",
+    "start": 259.663,
+    "end": 261.982
+  },
+  {
+    "cue_id": "S10_085_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "text": "Thầy viết slide này trước hay sau bài đăng Facebook vậy?",
+    "start": 262.117,
+    "end": 264.787
+  },
+  {
+    "cue_id": "S10_086_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "text": "Trước chứ anh!",
+    "start": 265.237,
+    "end": 266.063
+  },
+  {
+    "cue_id": "S10_087_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "text": "Thảo nào.",
+    "start": 266.513,
+    "end": 267.125
+  },
+  {
+    "cue_id": "S10_088_teacher_pig",
+    "scene_id": "S10",
+    "speaker": "Thầy Lợn",
+    "text": "Thảo nào là sao anh?",
+    "start": 267.475,
+    "end": 268.481
+  },
+  {
+    "cue_id": "S10_089_cow_3",
+    "scene_id": "S10",
+    "speaker": "Bò 3",
+    "text": "Không có gì. Tôi tưởng thầy vừa rút kinh nghiệm xong.",
+    "start": 268.616,
+    "end": 271.287
+  },
+  {
+    "cue_id": "S11_090_narrator",
+    "scene_id": "S11",
+    "speaker": "Người kể",
+    "text": "Cáo đứng bên cạnh máy tính, cố gắng nhịn cười. Trong khi đó, vị khách doanh nghiệp thứ tư mở điện thoại.",
+    "start": 271.692,
+    "end": 275.92
+  },
+  {
+    "cue_id": "S11_091_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "text": "Thầy ơi, bên công ty tôi vừa nhắn sang. Họ muốn thầy bỏ tên doanh nghiệp chúng tôi khỏi bài đăng.",
+    "start": 276.055,
+    "end": 279.974
+  },
+  {
+    "cue_id": "S11_092_teacher_pig",
+    "scene_id": "S11",
+    "speaker": "Thầy Lợn",
+    "text": "Ơ, nhưng tôi đang bảo vệ công sức của các anh mà!",
+    "start": 280.109,
+    "end": 282.481
+  },
+  {
+    "cue_id": "S11_093_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "text": "Công sức của chúng tôi không cần được bảo vệ bằng cách xúc phạm sinh viên.",
+    "start": 282.616,
+    "end": 285.511
+  },
+  {
+    "cue_id": "S11_094_teacher_pig",
+    "scene_id": "S11",
+    "speaker": "Thầy Lợn",
+    "text": "Nhưng các anh đến đây mất cả buổi sáng thứ Bảy!",
+    "start": 285.646,
+    "end": 287.484
+  },
+  {
+    "cue_id": "S11_095_cow_4",
+    "scene_id": "S11",
+    "speaker": "Bò 4",
+    "text": "Đúng. Chúng tôi tự nguyện nhận lời tham gia. Còn các bạn sinh viên thì chưa nhận lời. Hai việc đó khác nhau mà thầy.",
+    "start": 287.619,
+    "end": 292.144
+  },
+  {
+    "cue_id": "S12_096_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "text": "Thôi được rồi! Nếu mọi người thấy ngôn ngữ chưa phù hợp thì tôi xóa bài!",
+    "start": 292.549,
+    "end": 295.486
+  },
+  {
+    "cue_id": "S12_097_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "text": "Dạ, thầy có cần em soạn lời xin lỗi không ạ?",
+    "start": 295.621,
+    "end": 297.78
+  },
+  {
+    "cue_id": "S12_098_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "text": "Có. Em viết thế này. Tôi xin phép xóa bài viết vì sử dụng ngôn ngữ chưa phù hợp. Thành thật xin lỗi các bạn theo dõi. Bài viết chỉ thể hiện quan điểm cá nhân, không đại diện cho nhà trường.",
+    "start": 297.915,
+    "end": 306.345
+  },
+  {
+    "cue_id": "S12_099_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "text": "Dạ, thế còn các bạn sinh viên thì sao ạ?",
+    "start": 306.48,
+    "end": 308.308
+  },
+  {
+    "cue_id": "S12_100_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "text": "Sinh viên thì sao?",
+    "start": 308.443,
+    "end": 309.556
+  },
+  {
+    "cue_id": "S12_101_student_fox",
+    "scene_id": "S12",
+    "speaker": "Cáo",
+    "text": "Thầy xin lỗi những người theo dõi, nhưng người bị thầy chửi là sinh viên mà.",
+    "start": 309.691,
+    "end": 312.67
+  },
+  {
+    "cue_id": "S12_102_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "text": "Thì đằng nào chúng nó chẳng đọc được!",
+    "start": 312.805,
+    "end": 314.292
+  },
+  {
+    "cue_id": "S12_103_cow_1",
+    "scene_id": "S12",
+    "speaker": "Bò 1",
+    "text": "Thầy cho em ấy mở lại slide lúc nãy đi.",
+    "start": 314.692,
+    "end": 316.712
+  },
+  {
+    "cue_id": "S12_104_teacher_pig",
+    "scene_id": "S12",
+    "speaker": "Thầy Lợn",
+    "text": "Slide nào anh?",
+    "start": 316.847,
+    "end": 317.732
+  },
+  {
+    "cue_id": "S12_105_cow_1",
+    "scene_id": "S12",
+    "speaker": "Bò 1",
+    "text": "Cái phần chịu trách nhiệm về lời nói và hành vi của mình ấy.",
+    "start": 317.867,
+    "end": 320.633
+  },
+  {
+    "cue_id": "S13_106_narrator",
+    "scene_id": "S13",
+    "speaker": "Người kể",
+    "text": "Gần chín giờ sáng. Hội trường vẫn không có một sinh viên nào đến tham dự. Thầy Lợn nhìn bốn vị khách, thở dài.",
+    "start": 321.333,
+    "end": 325.785
+  },
+  {
+    "cue_id": "S13_107_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "text": "Thôi, chương trình hôm nay chắc phải hủy rồi. Tiếc thật. Bao nhiêu nội dung về văn hóa ứng xử mà chẳng có sinh viên nào được học.",
+    "start": 325.92,
+    "end": 331.791
+  },
+  {
+    "cue_id": "S13_108_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "text": "Không cần hủy đâu thầy.",
+    "start": 331.926,
+    "end": 333.125
+  },
+  {
+    "cue_id": "S13_109_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "text": "Ơ, nhưng có ai đến học đâu anh?",
+    "start": 333.26,
+    "end": 334.981
+  },
+  {
+    "cue_id": "S13_110_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "text": "Có một người rồi mà.",
+    "start": 335.481,
+    "end": 336.584
+  },
+  {
+    "cue_id": "S13_111_teacher_pig",
+    "scene_id": "S13",
+    "speaker": "Thầy Lợn",
+    "text": "Ai?",
+    "start": 337.284,
+    "end": 337.96
+  },
+  {
+    "cue_id": "S13_112_cow_1",
+    "scene_id": "S13",
+    "speaker": "Bò 1",
+    "text": "Thầy ngồi xuống đi. Để chúng tôi chia sẻ.",
+    "start": 338.76,
+    "end": 340.882
+  },
+  {
+    "cue_id": "S13_113_narrator",
+    "scene_id": "S13",
+    "speaker": "Người kể",
+    "text": "Và đó là buổi hội thảo đầu tiên trong sự nghiệp giảng dạy của thầy Lợn, mà người tổ chức cũng là người duy nhất cần được đào tạo.",
+    "start": 341.782,
+    "end": 346.916
+  }
+]

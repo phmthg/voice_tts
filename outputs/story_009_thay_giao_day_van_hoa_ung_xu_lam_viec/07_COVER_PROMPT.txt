@@ -1,0 +1,7 @@
+Tạo cover video dọc 9:16 (1080x1920) cho series hoạt hình châm biếm Dev Thích Kể Chuyện, sử dụng đúng art style/character rig do kênh sở hữu nếu có. Bối cảnh hội trường đại học hư cấu với hàng ghế đỏ trống trơn. Nhân vật chính thầy Lợn (lợn hồng mặc sơ mi và cà vạt, kính chữ nhật) ở trung tâm, một tay cầm điện thoại, gương mặt vừa giận vừa bối rối. Bên phải phía sau là một đại diện doanh nghiệp Bò mặc blazer, nét mặt ngạc nhiên điềm tĩnh, phía trái có Cáo sinh viên trẻ bên laptop nhìn sang. Không thêm người thật hoặc logo trường, doanh nghiệp, app. Không copy hình từ video ngoài. Ánh sáng rõ, tương phản, silhouette dễ nhận dạng khi thu nhỏ trên điện thoại. Giữ nửa trên vừa đủ khoảng trống cho chữ và toàn bộ mặt nhân vật trong trung tâm khung dọc.
+
+Chữ chính nếu công cụ hỗ trợ tiếng Việt chuẩn:
+DẠY VĂN HÓA
+CHỬI SINH VIÊN
+
+Hai dòng, chữ lớn, đậm, tương phản, không che mặt, ưu tiên trắng và vàng/đỏ có viền tối. Tên kênh Dev Thích Kể Chuyện nhỏ hơn nếu không làm rối. Không nhồi chữ, không phụ đề dài. Nếu trình tạo ảnh sai chữ, render không chữ rồi overlay đúng văn bản bằng renderer, không dùng chữ méo. Xuất output/story_009_cover.png và nhìn qua crop hiển thị trong profile.

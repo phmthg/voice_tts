@@ -1,0 +1,114 @@
+﻿cue_id,scene_id,speaker,voice_key,text,expected_audio_file
+S01_001_cow_1,S01,Bò 1,cow_1,"Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",audio/lines/S01_001_cow_1.mp3
+S01_002_teacher_pig,S01,Thầy Lợn,teacher_pig,"Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",audio/lines/S01_002_teacher_pig.mp3
+S01_003_cow_1,S01,Bò 1,cow_1,À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?,audio/lines/S01_003_cow_1.mp3
+S01_004_teacher_pig,S01,Thầy Lợn,teacher_pig,Ơ… anh đọc được rồi à?,audio/lines/S01_004_teacher_pig.mp3
+S01_005_cow_1,S01,Bò 1,cow_1,Vâng. Vợ tôi vừa gửi. Chị ấy hỏi tôi đang đi dự hội thảo hay đi họp xử lý kỷ luật sinh viên.,audio/lines/S01_005_cow_1.mp3
+S02_006_narrator,S02,Người kể,narrator,"Mọi chuyện bắt đầu từ sáng thứ Bảy, tại một hội trường có sức chứa gần năm trăm sinh viên.",audio/lines/S02_006_narrator.mp3
+S02_007_narrator,S02,Người kể,narrator,"Bốn doanh nghiệp được mời đến chia sẻ kinh nghiệm. Năm trăm chai nước đã được chuẩn bị. Âm thanh, ánh sáng và máy chiếu đều sẵn sàng.",audio/lines/S02_007_narrator.mp3
+S02_008_narrator,S02,Người kể,narrator,Chỉ thiếu đúng một thứ. Sinh viên.,audio/lines/S02_008_narrator.mp3
+S03_009_teacher_pig,S03,Thầy Lợn,teacher_pig,Cáo! Em kiểm tra lại thông báo xem. Có khi nào mình ghi nhầm ngày không?,audio/lines/S03_009_teacher_pig.mp3
+S03_010_student_fox,S03,Cáo,student_fox,"Dạ không thầy. Bảy giờ sáng thứ Bảy, đúng hội trường này ạ.",audio/lines/S03_010_student_fox.mp3
+S03_011_teacher_pig,S03,Thầy Lợn,teacher_pig,Thế sao không có một đứa nào đến?,audio/lines/S03_011_teacher_pig.mp3
+S03_012_student_fox,S03,Cáo,student_fox,Em không biết ạ.,audio/lines/S03_012_student_fox.mp3
+S03_013_teacher_pig,S03,Thầy Lợn,teacher_pig,Hội thảo miễn phí. Có nước uống. Có doanh nghiệp đến chia sẻ. Thầy còn chẳng bắt chúng nó đóng một đồng nào. Thế mà không biết đường đến!,audio/lines/S03_013_teacher_pig.mp3
+S03_014_student_fox,S03,Cáo,student_fox,"Dạ, hay là mình kiểm tra số lượng đăng ký trước ạ?",audio/lines/S03_014_student_fox.mp3
+S03_015_teacher_pig,S03,Thầy Lợn,teacher_pig,Thầy không làm form đăng ký.,audio/lines/S03_015_teacher_pig.mp3
+S03_016_student_fox,S03,Cáo,student_fox,"Ơ, thế làm sao thầy biết có bao nhiêu bạn đến?",audio/lines/S03_016_student_fox.mp3
+S03_017_teacher_pig,S03,Thầy Lợn,teacher_pig,Thầy gửi thông báo cho gần năm trăm đứa. Ít nhất cũng phải được một hai trăm đứa chứ!,audio/lines/S03_017_teacher_pig.mp3
+S03_018_student_fox,S03,Cáo,student_fox,"Dạ, thế một hai trăm sinh viên ấy là do thầy tự dự kiến ạ?",audio/lines/S03_018_student_fox.mp3
+S03_019_teacher_pig,S03,Thầy Lợn,teacher_pig,Chứ chẳng lẽ muốn sinh viên đi học hỏi cũng phải đi năn nỉ từng đứa?,audio/lines/S03_019_teacher_pig.mp3
+S04_020_narrator,S04,Người kể,narrator,Bảy giờ ba mươi phút. Bốn vị khách doanh nghiệp đã đến đầy đủ.,audio/lines/S04_020_narrator.mp3
+S04_021_narrator,S04,Người kể,narrator,"Thầy Lợn đứng trên sân khấu, nhìn xuống hàng trăm chiếc ghế đỏ trống trơn. Sau vài phút đi qua đi lại, thầy quyết định lấy điện thoại ra.",audio/lines/S04_021_narrator.mp3
+S04_022_teacher_pig,S04,Thầy Lợn,teacher_pig,Phải có người nói thẳng thì cái thế hệ này mới khá lên được!,audio/lines/S04_022_teacher_pig.mp3
+S04_023_student_fox,S04,Cáo,student_fox,Thầy định làm gì ạ?,audio/lines/S04_023_student_fox.mp3
+S04_024_teacher_pig,S04,Thầy Lợn,teacher_pig,Viết Facebook!,audio/lines/S04_024_teacher_pig.mp3
+S04_025_narrator,S04,Người kể,narrator,Và thế là một bài viết ra đời ngay tại buổi hội thảo về văn hóa ứng xử.,audio/lines/S04_025_narrator.mp3
+S05_026_teacher_pig,S05,Thầy Lợn,teacher_pig,"Hội trường hôm nay đẹp thật. Đẹp vì vắng bọn ngu, bọn ý thức kém.",audio/lines/S05_026_teacher_pig.mp3
+S05_027_teacher_pig,S05,Thầy Lợn,teacher_pig,Xã hội luôn hướng đến những điều tốt đẹp hơn. Và những kẻ thiếu ý thức chưa bao giờ xứng đáng trở thành thành viên của một xã hội văn minh.,audio/lines/S05_027_teacher_pig.mp3
+S05_028_teacher_pig,S05,Thầy Lợn,teacher_pig,"Chúng tôi thức đêm, đến sớm, chạy ngược chạy xuôi, chuẩn bị chương trình, âm thanh, ánh sáng, nước uống. Để rồi nhận lại một biển ghế đỏ trống trơn.",audio/lines/S05_028_teacher_pig.mp3
+S05_029_teacher_pig,S05,Thầy Lợn,teacher_pig,"Bốn doanh nghiệp đối tác cũng dành thời gian quý báu của mình để đến đây, cùng chứng kiến cảnh tượng đáng thất vọng này.",audio/lines/S05_029_teacher_pig.mp3
+S05_030_teacher_pig,S05,Thầy Lợn,teacher_pig,"Cảm giác chẳng khác nào chuẩn bị một tiệc cưới thật lớn, đến giờ tổ chức thì cả cô dâu lẫn chú rể đều bận ngủ.",audio/lines/S05_030_teacher_pig.mp3
+S05_031_teacher_pig,S05,Thầy Lợn,teacher_pig,"Còn các em, chắc đang bận làm những việc quan trọng hơn như lướt TikTok, ngủ nướng, chơi game, hoặc đơn giản là quên mất mình đang là sinh viên đại học.",audio/lines/S05_031_teacher_pig.mp3
+S05_032_teacher_pig,S05,Thầy Lợn,teacher_pig,Lần sau các em không đến cũng được. Hội trường này vốn không dành cho những người có ý thức như vậy. Chỉ tiếc công sức của những người tổ chức.,audio/lines/S05_032_teacher_pig.mp3
+S05_033_narrator,S05,Người kể,narrator,"Thầy Lợn đọc lại bài viết một lần, cảm thấy từng câu từng chữ đều rất sâu sắc, rồi bấm đăng.",audio/lines/S05_033_narrator.mp3
+S06_034_student_fox,S06,Cáo,student_fox,"Thầy ơi, em thấy có một đoạn hơi chưa hợp lý ạ.",audio/lines/S06_034_student_fox.mp3
+S06_035_teacher_pig,S06,Thầy Lợn,teacher_pig,Đoạn nào?,audio/lines/S06_035_teacher_pig.mp3
+S06_036_student_fox,S06,Cáo,student_fox,Đoạn thầy ví hội thảo giống như đám cưới ấy.,audio/lines/S06_036_student_fox.mp3
+S06_037_teacher_pig,S06,Thầy Lợn,teacher_pig,Thầy thấy hình ảnh đấy rất hay.,audio/lines/S06_037_teacher_pig.mp3
+S06_038_student_fox,S06,Cáo,student_fox,Nhưng cô dâu chú rể phải đồng ý cưới thì người ta mới đặt tiệc chứ thầy.,audio/lines/S06_038_student_fox.mp3
+S06_039_teacher_pig,S06,Thầy Lợn,teacher_pig,Thế ý em là thầy tổ chức sai?,audio/lines/S06_039_teacher_pig.mp3
+S06_040_student_fox,S06,Cáo,student_fox,Dạ không. Em chỉ thắc mắc tại sao mình đặt tiệc trước khi hỏi cô dâu chú rể thôi ạ.,audio/lines/S06_040_student_fox.mp3
+S06_041_teacher_pig,S06,Thầy Lợn,teacher_pig,"Em còn trẻ, chưa từng đứng ra tổ chức chương trình lớn nên không hiểu được đâu!",audio/lines/S06_041_teacher_pig.mp3
+S07_042_narrator,S07,Người kể,narrator,"Bài đăng nhanh chóng được chia sẻ. Chỉ có điều, phản ứng của mọi người lại không giống như những gì thầy Lợn mong đợi.",audio/lines/S07_042_narrator.mp3
+S07_043_student_fox,S07,Cáo,student_fox,"Thầy ơi, có người bình luận này.",audio/lines/S07_043_student_fox.mp3
+S07_044_teacher_pig,S07,Thầy Lợn,teacher_pig,Đọc xem.,audio/lines/S07_044_teacher_pig.mp3
+S07_045_student_fox,S07,Cáo,student_fox,Bạn ấy hỏi chương trình có bắt buộc tham gia không ạ?,audio/lines/S07_045_student_fox.mp3
+S07_046_teacher_pig,S07,Thầy Lợn,teacher_pig,Không bắt buộc!,audio/lines/S07_046_teacher_pig.mp3
+S07_047_student_fox,S07,Cáo,student_fox,Bạn ấy hỏi thế không tham gia thì đã vi phạm quy định nào?,audio/lines/S07_047_student_fox.mp3
+S07_048_teacher_pig,S07,Thầy Lợn,teacher_pig,"Không vi phạm quy định, nhưng thiếu ý thức!",audio/lines/S07_048_teacher_pig.mp3
+S07_049_student_fox,S07,Cáo,student_fox,Có bạn khác bảo sáng nay bạn ấy đi làm thêm để đóng tiền trọ.,audio/lines/S07_049_student_fox.mp3
+S07_050_teacher_pig,S07,Thầy Lợn,teacher_pig,Sinh viên bây giờ lúc nào cũng có lý do!,audio/lines/S07_050_teacher_pig.mp3
+S07_051_student_fox,S07,Cáo,student_fox,Có bạn bảo nhà cách trường ba mươi cây số. Thứ Bảy bạn ấy không có lịch học nên không đến trường.,audio/lines/S07_051_student_fox.mp3
+S07_052_teacher_pig,S07,Thầy Lợn,teacher_pig,"Thế sau này đi làm, công ty có việc thì cũng bảo nhà xa à?",audio/lines/S07_052_teacher_pig.mp3
+S07_053_student_fox,S07,Cáo,student_fox,"Dạ, nhưng đây có phải lịch làm việc bắt buộc đâu thầy.",audio/lines/S07_053_student_fox.mp3
+S07_054_teacher_pig,S07,Thầy Lợn,teacher_pig,Em đang bênh những đứa thiếu ý thức đấy à?,audio/lines/S07_054_teacher_pig.mp3
+S07_055_student_fox,S07,Cáo,student_fox,Dạ không. Em đang đọc bình luận theo yêu cầu của thầy thôi.,audio/lines/S07_055_student_fox.mp3
+S08_056_narrator,S08,Người kể,narrator,"Lúc này, vị khách doanh nghiệp đầu tiên tiến lại gần.",audio/lines/S08_056_narrator.mp3
+S08_057_cow_1,S08,Bò 1,cow_1,"Thầy cho tôi hỏi, chủ đề hội thảo hôm nay là gì nhỉ?",audio/lines/S08_057_cow_1.mp3
+S08_058_teacher_pig,S08,Thầy Lợn,teacher_pig,"Văn hóa ứng xử và đạo đức của sinh viên trong môi trường doanh nghiệp, anh ạ.",audio/lines/S08_058_teacher_pig.mp3
+S08_059_cow_1,S08,Bò 1,cow_1,À. Thế bài đăng gọi sinh viên là bọn ngu trên Facebook của thầy là tài liệu thực hành cho chương trình hôm nay à?,audio/lines/S08_059_cow_1.mp3
+S08_060_teacher_pig,S08,Thầy Lợn,teacher_pig,"Không, không! Cái đấy là do tôi bức xúc quá thôi anh.",audio/lines/S08_060_teacher_pig.mp3
+S08_061_cow_1,S08,Bò 1,cow_1,Tôi hiểu. Chuẩn bị vất vả mà không có người đến thì ai cũng thất vọng. Nhưng tôi muốn hỏi một chút. Có sinh viên nào đã cam kết tham dự rồi tự ý bỏ không?,audio/lines/S08_061_cow_1.mp3
+S08_062_teacher_pig,S08,Thầy Lợn,teacher_pig,Dạ không.,audio/lines/S08_062_teacher_pig.mp3
+S08_063_cow_1,S08,Bò 1,cow_1,Có sinh viên nào vi phạm nội quy của trường không?,audio/lines/S08_063_cow_1.mp3
+S08_064_teacher_pig,S08,Thầy Lợn,teacher_pig,Cũng không.,audio/lines/S08_064_teacher_pig.mp3
+S08_065_cow_1,S08,Bò 1,cow_1,Thế cụ thể các bạn ấy đã làm sai điều gì?,audio/lines/S08_065_cow_1.mp3
+S08_066_teacher_pig,S08,Thầy Lợn,teacher_pig,Sai ở chỗ không biết trân trọng cơ hội mà chúng ta mang đến!,audio/lines/S08_066_teacher_pig.mp3
+S08_067_cow_1,S08,Bò 1,cow_1,"Nhưng trước khi mang cơ hội đến, thầy có hỏi xem các bạn ấy đang cần cơ hội gì không?",audio/lines/S08_067_cow_1.mp3
+S09_068_cow_2,S09,Bò 2,cow_2,"Tôi kể thầy nghe chuyện này. Tháng trước công ty tôi tổ chức một buổi workshop miễn phí. Dự kiến tám mươi khách tham dự, cuối cùng chỉ có sáu người đến.",audio/lines/S09_068_cow_2.mp3
+S09_069_teacher_pig,S09,Thầy Lợn,teacher_pig,Đấy! Anh cũng hiểu cảm giác này đúng không?,audio/lines/S09_069_teacher_pig.mp3
+S09_070_cow_2,S09,Bò 2,cow_2,Vâng. Hôm sau tôi gọi đội marketing lên họp.,audio/lines/S09_070_cow_2.mp3
+S09_071_teacher_pig,S09,Thầy Lợn,teacher_pig,Để xử lý những người không đến à?,audio/lines/S09_071_teacher_pig.mp3
+S09_072_cow_2,S09,Bò 2,cow_2,Không. Để xem tại sao công ty mình tổ chức một chương trình mà chẳng ai muốn đến.,audio/lines/S09_072_cow_2.mp3
+S09_073_teacher_pig,S09,Thầy Lợn,teacher_pig,Nhưng sinh viên không giống khách hàng anh ạ.,audio/lines/S09_073_teacher_pig.mp3
+S09_074_cow_2,S09,Bò 2,cow_2,Đúng. Khách hàng không có trách nhiệm phải học cách ứng xử từ tôi. Còn sinh viên thì học cách ứng xử từ thầy.,audio/lines/S09_074_cow_2.mp3
+S10_075_narrator,S10,Người kể,narrator,Thầy Lợn bắt đầu cảm thấy cuộc trò chuyện không còn đi đúng hướng mình mong muốn. Thầy quay sang Cáo.,audio/lines/S10_075_narrator.mp3
+S10_076_teacher_pig,S10,Thầy Lợn,teacher_pig,Em mở slide chương trình lên đi. Để các anh xem hôm nay thầy đã chuẩn bị những gì.,audio/lines/S10_076_teacher_pig.mp3
+S10_077_student_fox,S10,Cáo,student_fox,Vâng ạ.,audio/lines/S10_077_student_fox.mp3
+S10_078_narrator,S10,Người kể,narrator,Chiếc máy chiếu sáng lên. Trên màn hình hiện ra dòng chữ lớn.,audio/lines/S10_078_narrator.mp3
+S10_079_student_fox,S10,Cáo,student_fox,Kỹ năng ứng xử chuyên nghiệp trong môi trường làm việc.,audio/lines/S10_079_student_fox.mp3
+S10_080_teacher_pig,S10,Thầy Lợn,teacher_pig,Đấy! Thầy dành cả tuần để soạn nội dung này cho sinh viên!,audio/lines/S10_080_teacher_pig.mp3
+S10_081_cow_3,S10,Bò 3,cow_3,Em chuyển sang trang tiếp theo được không?,audio/lines/S10_081_cow_3.mp3
+S10_082_student_fox,S10,Cáo,student_fox,Dạ.,audio/lines/S10_082_student_fox.mp3
+S10_083_cow_3,S10,Bò 3,cow_3,"Ồ, nội dung hay đấy! Bình tĩnh trước những tình huống không như mong muốn. Tôn trọng sự khác biệt. Không quy chụp, không xúc phạm cá nhân. Phê bình hành vi thay vì công kích con người.",audio/lines/S10_083_cow_3.mp3
+S10_084_teacher_pig,S10,Thầy Lợn,teacher_pig,Vâng. Những kỹ năng này sinh viên bây giờ rất thiếu!,audio/lines/S10_084_teacher_pig.mp3
+S10_085_cow_3,S10,Bò 3,cow_3,Thầy viết slide này trước hay sau bài đăng Facebook vậy?,audio/lines/S10_085_cow_3.mp3
+S10_086_teacher_pig,S10,Thầy Lợn,teacher_pig,Trước chứ anh!,audio/lines/S10_086_teacher_pig.mp3
+S10_087_cow_3,S10,Bò 3,cow_3,Thảo nào.,audio/lines/S10_087_cow_3.mp3
+S10_088_teacher_pig,S10,Thầy Lợn,teacher_pig,Thảo nào là sao anh?,audio/lines/S10_088_teacher_pig.mp3
+S10_089_cow_3,S10,Bò 3,cow_3,Không có gì. Tôi tưởng thầy vừa rút kinh nghiệm xong.,audio/lines/S10_089_cow_3.mp3
+S11_090_narrator,S11,Người kể,narrator,"Cáo đứng bên cạnh máy tính, cố gắng nhịn cười. Trong khi đó, vị khách doanh nghiệp thứ tư mở điện thoại.",audio/lines/S11_090_narrator.mp3
+S11_091_cow_4,S11,Bò 4,cow_4,"Thầy ơi, bên công ty tôi vừa nhắn sang. Họ muốn thầy bỏ tên doanh nghiệp chúng tôi khỏi bài đăng.",audio/lines/S11_091_cow_4.mp3
+S11_092_teacher_pig,S11,Thầy Lợn,teacher_pig,"Ơ, nhưng tôi đang bảo vệ công sức của các anh mà!",audio/lines/S11_092_teacher_pig.mp3
+S11_093_cow_4,S11,Bò 4,cow_4,Công sức của chúng tôi không cần được bảo vệ bằng cách xúc phạm sinh viên.,audio/lines/S11_093_cow_4.mp3
+S11_094_teacher_pig,S11,Thầy Lợn,teacher_pig,Nhưng các anh đến đây mất cả buổi sáng thứ Bảy!,audio/lines/S11_094_teacher_pig.mp3
+S11_095_cow_4,S11,Bò 4,cow_4,Đúng. Chúng tôi tự nguyện nhận lời tham gia. Còn các bạn sinh viên thì chưa nhận lời. Hai việc đó khác nhau mà thầy.,audio/lines/S11_095_cow_4.mp3
+S12_096_teacher_pig,S12,Thầy Lợn,teacher_pig,Thôi được rồi! Nếu mọi người thấy ngôn ngữ chưa phù hợp thì tôi xóa bài!,audio/lines/S12_096_teacher_pig.mp3
+S12_097_student_fox,S12,Cáo,student_fox,"Dạ, thầy có cần em soạn lời xin lỗi không ạ?",audio/lines/S12_097_student_fox.mp3
+S12_098_teacher_pig,S12,Thầy Lợn,teacher_pig,"Có. Em viết thế này. Tôi xin phép xóa bài viết vì sử dụng ngôn ngữ chưa phù hợp. Thành thật xin lỗi các bạn theo dõi. Bài viết chỉ thể hiện quan điểm cá nhân, không đại diện cho nhà trường.",audio/lines/S12_098_teacher_pig.mp3
+S12_099_student_fox,S12,Cáo,student_fox,"Dạ, thế còn các bạn sinh viên thì sao ạ?",audio/lines/S12_099_student_fox.mp3
+S12_100_teacher_pig,S12,Thầy Lợn,teacher_pig,Sinh viên thì sao?,audio/lines/S12_100_teacher_pig.mp3
+S12_101_student_fox,S12,Cáo,student_fox,"Thầy xin lỗi những người theo dõi, nhưng người bị thầy chửi là sinh viên mà.",audio/lines/S12_101_student_fox.mp3
+S12_102_teacher_pig,S12,Thầy Lợn,teacher_pig,Thì đằng nào chúng nó chẳng đọc được!,audio/lines/S12_102_teacher_pig.mp3
+S12_103_cow_1,S12,Bò 1,cow_1,Thầy cho em ấy mở lại slide lúc nãy đi.,audio/lines/S12_103_cow_1.mp3
+S12_104_teacher_pig,S12,Thầy Lợn,teacher_pig,Slide nào anh?,audio/lines/S12_104_teacher_pig.mp3
+S12_105_cow_1,S12,Bò 1,cow_1,Cái phần chịu trách nhiệm về lời nói và hành vi của mình ấy.,audio/lines/S12_105_cow_1.mp3
+S13_106_narrator,S13,Người kể,narrator,"Gần chín giờ sáng. Hội trường vẫn không có một sinh viên nào đến tham dự. Thầy Lợn nhìn bốn vị khách, thở dài.",audio/lines/S13_106_narrator.mp3
+S13_107_teacher_pig,S13,Thầy Lợn,teacher_pig,"Thôi, chương trình hôm nay chắc phải hủy rồi. Tiếc thật. Bao nhiêu nội dung về văn hóa ứng xử mà chẳng có sinh viên nào được học.",audio/lines/S13_107_teacher_pig.mp3
+S13_108_cow_1,S13,Bò 1,cow_1,Không cần hủy đâu thầy.,audio/lines/S13_108_cow_1.mp3
+S13_109_teacher_pig,S13,Thầy Lợn,teacher_pig,"Ơ, nhưng có ai đến học đâu anh?",audio/lines/S13_109_teacher_pig.mp3
+S13_110_cow_1,S13,Bò 1,cow_1,Có một người rồi mà.,audio/lines/S13_110_cow_1.mp3
+S13_111_teacher_pig,S13,Thầy Lợn,teacher_pig,Ai?,audio/lines/S13_111_teacher_pig.mp3
+S13_112_cow_1,S13,Bò 1,cow_1,Thầy ngồi xuống đi. Để chúng tôi chia sẻ.,audio/lines/S13_112_cow_1.mp3
+S13_113_narrator,S13,Người kể,narrator,"Và đó là buổi hội thảo đầu tiên trong sự nghiệp giảng dạy của thầy Lợn, mà người tổ chức cũng là người duy nhất cần được đào tạo.",audio/lines/S13_113_narrator.mp3

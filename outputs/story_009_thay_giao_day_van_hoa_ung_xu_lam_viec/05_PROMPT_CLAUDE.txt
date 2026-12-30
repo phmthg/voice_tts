@@ -1,0 +1,7 @@
+Bạn là đạo diễn animation và video engineer phụ trách kênh Dev Thích Kể Chuyện.
+
+Đọc toàn bộ production folder story_009, đặc biệt 01_SCRIPT.md, 02_STORYBOARD.md, 03_CHARACTERS_AND_ART.md, 04_PRODUCTION_SPEC.md và voice/voice_cues.json. Dùng voice MP3 tôi cung cấp trong audio/ (master hoặc từng cue), không tự tạo voice mới. Nếu tôi cung cấp source/rig/video Bò 002 do kênh sở hữu, tái sử dụng đúng workflow, style, character rig và chất lượng hình ảnh tương thích; làm nhân vật thầy Lợn, Cáo sinh viên và bốn Bò doanh nghiệp nhất quán. Đừng sao chép asset/video bên ngoài.
+
+Sản xuất video dọc 1080x1920. Hook từ frame đầu, diễn thoại đa dạng, lipsync chính xác, timing/phụ đề theo voice thật, camera và reaction hợp lý, giữ nguyên toàn bộ nội dung, không có giới hạn 3 phút. Nhấn mạnh bài đăng, slide tự phản biện và cú lật đổi vai cuối. Không intro dài, không chữ thừa, không nhạc lấy từ clip tham khảo, không logo/cá nhân thật.
+
+Kiểm tra đầu vào; nếu chưa có audio hoặc thiếu cue, báo tôi đúng file cần bổ sung. Nếu đầy đủ, thực hiện end-to-end: dựng, render, kiểm tra mobile và toàn bộ audio/subtitle/frame, sửa lỗi, xuất MP4 final, cover, SRT, timeline và báo cáo QA vào output/. Không dừng ở bản plan hay mockup.
